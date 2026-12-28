@@ -83,11 +83,12 @@
     "highlights": "showcase/valley.mp4",
     "model": {
       "file": "showcase/model.glb",
-      "note": "The A-10C Thunderbolt II that flies the game's gun runs. Drag to turn it, scroll to move in.",
+      "options": {"texture_max": 2048, "texture_quality": 90},
+      "note": "The A-10C from the film. Turn it to see the shark mouth, cockpit and underwing stores. Drag to rotate and scroll to zoom.",
       "view": {
-        "yaw": 30,
-        "pitch": 12,
-        "fit": 0.9
+        "yaw": 224,
+        "pitch": 19,
+        "fit": 0.79
       },
       "credit": {
         "what": "The A-10C Thunderbolt II",

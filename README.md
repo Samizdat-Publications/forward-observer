@@ -10,7 +10,9 @@ You have a map, a radio and a pair of binoculars. Somewhere in the valley, a con
 
 [Watch the A-10 sequence with sound in 1440p](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4) &nbsp; / &nbsp; [See and hear the valley in daylight, haze and moonlight](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/valley.mp4)
 
-The reel uses staged in-engine camera angles and the game's own sound effects. The screenshots below show the player's view.
+[Making Forward Observer in 54 pictures](making-of/) &nbsp; / &nbsp; [Explore the interactive A-10](https://samizdatpublications.com/files/forward-observer/)
+
+The reel uses staged in-engine camera angles and the game's own sound effects. The screenshots below show the player's view. The reel includes the newer A-10 smoke from the development build. The Windows beta still uses the original effect.
 
 **Forward Observer** is a single-player observation and radio simulation by Stewart Gregerson, a former U.S. Army 13F. You stay at the observation post. The crews are voices on the radio, and everything you know about the outcome comes from watching the valley. Eleven scenarios range from a guided introduction to a crossing under smoke, a night watch and support from Apaches and A-10s.
 

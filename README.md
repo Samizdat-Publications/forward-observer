@@ -6,9 +6,11 @@
 
 You have a map, a radio and a pair of binoculars. Somewhere in the valley, a convoy has left the road. Find it, follow it through the trees and decide what to report when the dust clears.
 
-[![A-10 banking over the hills, vehicles through the rangefinder and the observation post at sunset](showcase/preview.gif)](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4)
+[![An A-10 banks over the valley. An armored carrier explodes and a truck races ahead before a second blast leaves both vehicles burning.](showcase/preview.gif)](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4)
 
-[Watch the 12-second reel in 1440p](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4) &nbsp; / &nbsp; [See and hear the valley in daylight, haze and moonlight](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/valley.mp4)
+[Watch the A-10 sequence with sound in 1440p](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4) &nbsp; / &nbsp; [See and hear the valley in daylight, haze and moonlight](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/valley.mp4)
+
+The reel uses staged in-engine camera angles and the game's own sound effects. The screenshots below show the player's view.
 
 **Forward Observer** is a single-player observation and radio simulation by Stewart Gregerson, a former U.S. Army 13F. You stay at the observation post. The crews are voices on the radio, and everything you know about the outcome comes from watching the valley. Eleven scenarios range from a guided introduction to a crossing under smoke, a night watch and support from Apaches and A-10s.
 

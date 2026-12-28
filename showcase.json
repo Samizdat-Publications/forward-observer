@@ -1,0 +1,104 @@
+{
+  "name": "Forward Observer",
+  "repo": "forward-observer",
+  "pitch": "Watch a convoy through binoculars, work the radio and judge what changed in the valley across eleven single-player missions.",
+  "status": "in-development",
+  "version": "0.9.1-beta.1",
+  "kind": "simulation",
+  "started": "2026-09-24",
+  "updated": "2026-12-28",
+  "tech": [
+    "GDScript",
+    "Godot 4.7",
+    "Blender",
+    "ElevenLabs"
+  ],
+  "models": [
+    "Opus 5.5",
+    "Opus 5.6",
+    "Fable 5.2",
+    "Codex"
+  ],
+  "links": {
+    "play": "",
+    "landing": "https://github.com/Samizdat-Publications/forward-observer",
+    "devlog": "",
+    "download": "https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Windows-x64.exe"
+  },
+  "credits": [
+    {
+      "what": "Hessian 230 texture (sandbags)",
+      "who": "Poly Haven",
+      "licence": "CC0"
+    },
+    {
+      "what": "Ground textures forrest_ground_01, brown_mud_dry, forest_leaves_04",
+      "who": "Rob Tuytel, Poly Haven",
+      "licence": "CC0"
+    },
+    {
+      "what": "Ground texture rocky_trail",
+      "who": "Amal Kumar, Poly Haven",
+      "licence": "CC0"
+    },
+    {
+      "what": "Ground texture gray_rocks",
+      "who": "Dimitrios Savva, Poly Haven",
+      "licence": "CC0"
+    },
+    {
+      "what": "Ground textures Ground072 and Ground073",
+      "who": "Lennart Demes, ambientCG",
+      "licence": "CC0"
+    },
+    {
+      "what": "Stardos Stencil font",
+      "who": "Vernon Adams",
+      "licence": "SIL OFL 1.1"
+    },
+    {
+      "what": "IBM Plex Mono and IBM Plex Sans Condensed fonts",
+      "who": "IBM",
+      "licence": "SIL OFL 1.1"
+    },
+    {
+      "what": "Radio voices, tutorial instructor, valley ambience and most effects",
+      "who": "Generated with ElevenLabs",
+      "licence": ""
+    },
+    {
+      "what": "A-10 approach and departure, a deep explosion",
+      "who": "Stewart Gregerson",
+      "licence": ""
+    },
+    {
+      "what": "Godot Engine",
+      "who": "Godot Engine contributors",
+      "licence": "MIT"
+    }
+  ],
+  "media": {
+    "film": "showcase/film.mp4",
+    "poster": "showcase/poster.png",
+    "highlights": "showcase/valley.mp4",
+    "model": {
+      "file": "showcase/model.glb",
+      "note": "The A-10C Thunderbolt II that flies the game's gun runs. Drag to turn it, scroll to move in.",
+      "view": {
+        "yaw": 30,
+        "pitch": 12,
+        "fit": 0.9
+      },
+      "credit": {
+        "what": "The A-10C Thunderbolt II",
+        "who": "Made for the project in Blender from public-domain three-view drawings",
+        "licence": ""
+      }
+    }
+  },
+  "hero": {
+    "gif": "showcase/preview.gif",
+    "clip": "showcase/film.mp4",
+    "poster": "showcase/poster.png"
+  }
+}

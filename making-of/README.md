@@ -182,7 +182,7 @@ In a separate test, we followed the first instant of an underwing launch. The mo
 
 The film showed the shark mouth, but the model beside it still had the old nose. We put the same A-10 from the game on the Samizdat turntable. The browser version keeps the cockpit, fan blades and separate stores in a 2.3 MB file. The earlier model had 13,536 triangles. The new one has 85,292.
 
-The gun smoke and launch lighting are in the development build. The Windows beta still uses the earlier effects.
+The first Windows beta shipped with the earlier effects. [Windows beta 2](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.2) brings the new gun smoke and launch lighting into the downloadable game.
 
 | [![The earlier model on the Samizdat page.](images/09-01-viewer-old.jpg)](images/09-01-viewer-old.jpg) | [![The new model on the same page. The initial view now shows the nose art.](images/09-02-viewer-new.jpg)](images/09-02-viewer-new.jpg) |
 |---|---|

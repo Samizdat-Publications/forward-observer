@@ -3,7 +3,7 @@
   "repo": "forward-observer",
   "pitch": "Watch a convoy through binoculars, work the radio and judge what changed in the valley across eleven single-player missions.",
   "status": "in-development",
-  "version": "0.9.1-beta.1",
+  "version": "0.9.1-beta.2",
   "kind": "simulation",
   "started": "2026-09-24",
   "updated": "2026-12-28",
@@ -23,7 +23,7 @@
     "play": "",
     "landing": "https://github.com/Samizdat-Publications/forward-observer",
     "devlog": "",
-    "download": "https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Windows-x64.exe"
+    "download": "https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.2/ForwardObserver-Windows-x64.exe"
   },
   "credits": [
     {

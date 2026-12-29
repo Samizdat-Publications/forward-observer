@@ -2,7 +2,7 @@
 
 ![Status: in development](https://img.shields.io/badge/status-in%20development-d29922)
 
-**[Download for Windows x64](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Windows-x64.exe)** &nbsp; / &nbsp; [Release notes and checksum](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.1) &nbsp; / &nbsp; [First mission](#your-first-mission) &nbsp; / &nbsp; [Controls](#controls)
+**[Download for Windows x64](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.2/ForwardObserver-Windows-x64.exe)** &nbsp; / &nbsp; [Release notes and checksum](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.2) &nbsp; / &nbsp; [First mission](#your-first-mission) &nbsp; / &nbsp; [Controls](#controls)
 
 You have a map, a radio and a pair of binoculars. Somewhere in the valley, a convoy has left the road. Find it, follow it through the trees and decide what to report when the dust clears.
 
@@ -12,17 +12,17 @@ You have a map, a radio and a pair of binoculars. Somewhere in the valley, a con
 
 [Making Forward Observer in 54 pictures](making-of/) &nbsp; / &nbsp; [Explore the interactive A-10](https://samizdatpublications.com/files/forward-observer/)
 
-The reel uses staged in-engine camera angles and the game's own sound effects. The screenshots below show the player's view. The reel includes the newer A-10 smoke from the development build. The Windows beta still uses the original effect.
+The reel uses staged in-engine camera angles and the game's own sound effects. The screenshots below show the player's view. Windows beta 2 includes the A-10 gun smoke seen in the film. On a missile launch, a brief flash lights the underside of the wing as the missile leaves its rail.
 
 **Forward Observer** is a single-player observation and radio simulation by Stewart Gregerson, a former U.S. Army 13F. You stay at the observation post. The crews are voices on the radio, and everything you know about the outcome comes from watching the valley. Eleven scenarios range from a guided introduction to a crossing under smoke, a night watch and support from Apaches and A-10s.
 
 ## Download and run
 
-1. On a **64-bit Windows PC**, [download ForwardObserver-Windows-x64.exe](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Windows-x64.exe) (1.25 GB). You can also open [Releases](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.1) and select the EXE under **Assets**. GitHub's automatic source archives contain this page and its media only.
+1. On a **64-bit Windows PC**, [download ForwardObserver-Windows-x64.exe](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.2/ForwardObserver-Windows-x64.exe) (1.25 GB). You can also open [Releases](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.2) and select the EXE under **Assets**. GitHub's automatic source archives contain this page and its media only.
 2. Wait for the download to finish. Save the EXE somewhere you can find it and double-click it. The game data is built in. You need no installer, separate data file, Godot editor or account.
 3. Use a mouse and keyboard. A Vulkan-capable graphics card with current drivers is recommended. The game starts on **High**. If the view stutters, open **Settings** and try **Balanced** for Medium graphics at 90% 3D resolution.
 
-This is the **0.9.1-beta.1** Windows build. It is unsigned, so Windows may show an unknown-publisher warning. Check that the download came from **Samizdat-Publications/forward-observer**. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/SHA256SUMS.txt) if you want to verify the file. If the values differ, discard the file. Leave your security protections on.
+This is the **0.9.1-beta.2** Windows build. It is unsigned, so Windows may show an unknown-publisher warning. Check that the download came from **Samizdat-Publications/forward-observer**. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.2/SHA256SUMS.txt) if you want to verify the file. If the values differ, discard the file. Leave your security protections on.
 
 ## Your first mission
 
@@ -81,7 +81,7 @@ A stationary vehicle may still be intact. The Field Guide lets you compare the s
 
 ## Help and feedback
 
-- **The download looks too small.** Check the filename. The playable release is one EXE of 1,253,195,016 bytes. A ZIP from the green Code button contains the public documentation and media.
+- **The download looks too small.** Check the filename. The playable release is one EXE of 1,253,203,824 bytes. A ZIP from the green Code button contains the public documentation and media.
 - **The game doesn't open.** Check your Windows architecture, the file hash and the graphics driver. There is no browser, Mac or Linux build in this release.
 - **The radio is waiting.** Look for a pending acknowledgement or select a response before pressing Enter. If you are looking at the valley, reopen the radio with R.
 - **Where are my results?** Settings and best results are saved locally. F12 captures go in the `screenshots` folder under `%APPDATA%\Godot\app_userdata\Forward Observer`.

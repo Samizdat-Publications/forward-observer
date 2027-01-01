@@ -4,7 +4,7 @@
 
 On December 27 and 28, 2026, we checked the valley from the observation post, played through the missions and put a camera beside an A-10. The last three chapters show the changes we made after the Windows beta shipped.
 
-[Turn the A-10 and watch the film](https://samizdatpublications.com/files/forward-observer/) &nbsp; / &nbsp; [Download Windows beta 4](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/ForwardObserver-Windows-x64.exe) &nbsp; / &nbsp; [Player guide](../README.md) &nbsp; / &nbsp; [Download 493 images and the offline gallery](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Making-Of-2026-12-28.zip) (272 MB ZIP)
+[Watch the gameplay trailer](https://samizdatpublications.com/files/forward-observer/#run) &nbsp; / &nbsp; [Turn the A-10](https://samizdatpublications.com/files/forward-observer/#model) &nbsp; / &nbsp; [Download Windows beta 4](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/ForwardObserver-Windows-x64.exe) &nbsp; / &nbsp; [Player guide](../README.md) &nbsp; / &nbsp; [Download 493 images and the offline gallery](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Making-Of-2026-12-28.zip) (272 MB ZIP)
 
 Select a picture for a larger view. To browse all eleven missions offline, extract the ZIP and open the included **index.html**.
 

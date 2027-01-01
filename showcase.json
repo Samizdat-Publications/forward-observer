@@ -21,6 +21,7 @@
   ],
   "links": {
     "play": "",
+    "trailer": "https://samizdatpublications.com/files/forward-observer/#run",
     "landing": "https://github.com/Samizdat-Publications/forward-observer",
     "devlog": "",
     "download": "https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/ForwardObserver-Windows-x64.exe"
@@ -78,8 +79,8 @@
     }
   ],
   "media": {
-    "film": "showcase/film.mp4",
-    "poster": "showcase/poster.png",
+    "film": "showcase/gameplay-loop.mp4",
+    "poster": "showcase/gameplay-poster.jpg",
     "highlights": "showcase/valley.mp4",
     "model": {
       "file": "showcase/model.glb",
@@ -98,8 +99,8 @@
     }
   },
   "hero": {
-    "gif": "showcase/preview.gif",
-    "clip": "showcase/film.mp4",
-    "poster": "showcase/poster.png"
+    "gif": "showcase/gameplay-preview.gif",
+    "clip": "showcase/gameplay-loop.mp4",
+    "poster": "showcase/gameplay-poster.jpg"
   }
 }

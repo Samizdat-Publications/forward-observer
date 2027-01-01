@@ -6,13 +6,15 @@
 
 You have a map, a radio and a pair of binoculars. Somewhere in the valley, a convoy has left the road. Find it, follow it through the trees and decide what to report when the dust clears.
 
-[![An A-10 banks over the valley. An armored carrier explodes and a truck races ahead before a second blast leaves both vehicles burning.](showcase/preview.gif)](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4)
+[![A-10 close air support and a truck racing through a barrage. Watch the gameplay trailer.](showcase/gameplay-preview.gif)](https://samizdatpublications.com/files/forward-observer/#run)
 
-[Watch the A-10 sequence with sound in 1440p](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4) &nbsp; / &nbsp; [See and hear the valley in daylight, haze and moonlight](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/valley.mp4)
+**[Watch the gameplay trailer with captions](https://samizdatpublications.com/files/forward-observer/#run)** (1:07) &nbsp; / &nbsp; [Download 1080p MP4](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/Forward-Observer-Gameplay.mp4) &nbsp; / &nbsp; [English subtitles](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/Forward-Observer-Gameplay.srt)
 
-[Making Forward Observer in 58 pictures](making-of/) &nbsp; / &nbsp; [Explore the interactive A-10](https://samizdatpublications.com/files/forward-observer/)
+One truck destroyed. Did you call it right? Follow Moving Convoy and A-10 support from the observation post to the replay. The footage comes from two recorded missions. The edit shortens the wait between calls and holds the report so you can read it.
 
-The film above uses staged camera angles. [See four frames from actual mission replays](making-of/#10-what-the-observer-couldnt-see).
+[Making Forward Observer in 58 pictures](making-of/) &nbsp; / &nbsp; [Explore the interactive A-10](https://samizdatpublications.com/files/forward-observer/#model) &nbsp; / &nbsp; [See four replay frames](making-of/#10-what-the-observer-couldnt-see)
+
+[Earlier staged A-10 film in 1440p](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/film.mp4) &nbsp; / &nbsp; [The valley in daylight, haze and moonlight](https://raw.githubusercontent.com/Samizdat-Publications/forward-observer/main/showcase/valley.mp4)
 
 **New in Windows beta 4** / New scores show the difficulty you played. Choose **USE BEST SEED** on the mission list to copy the number from your best run. Match the difficulty to try the same setup, or change it to see how you do. The game keeps a previous copy of your scores and settings and warns you if it cannot save a score.
 

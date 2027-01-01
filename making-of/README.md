@@ -1,10 +1,10 @@
 # Making Forward Observer
 
-## The Windows beta in 54 pictures
+## The Windows beta in 58 pictures
 
-On December 27 and 28, 2026, we checked the valley from the observation post, played through the missions and put a camera beside an A-10. The last two chapters show the changes we made after the Windows beta shipped.
+On December 27 and 28, 2026, we checked the valley from the observation post, played through the missions and put a camera beside an A-10. The last three chapters show the changes we made after the Windows beta shipped.
 
-[Turn the A-10 and watch the film](https://samizdatpublications.com/files/forward-observer/) &nbsp; / &nbsp; [Player guide](../README.md) &nbsp; / &nbsp; [Download 493 images and the offline gallery](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Making-Of-2026-12-28.zip) (272 MB ZIP)
+[Turn the A-10 and watch the film](https://samizdatpublications.com/files/forward-observer/) &nbsp; / &nbsp; [Download Windows beta 3](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.3/ForwardObserver-Windows-x64.exe) &nbsp; / &nbsp; [Player guide](../README.md) &nbsp; / &nbsp; [Download 493 images and the offline gallery](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.1/ForwardObserver-Making-Of-2026-12-28.zip) (272 MB ZIP)
 
 Select a picture for a larger view. To browse all eleven missions offline, extract the ZIP and open the included **index.html**.
 
@@ -182,8 +182,24 @@ In a separate test, we followed the first instant of an underwing launch. The mo
 
 The film showed the shark mouth, but the model beside it still had the old nose. We put the same A-10 from the game on the Samizdat turntable. The browser version keeps the cockpit, fan blades and separate stores in a 2.3 MB file. The earlier model had 13,536 triangles. The new one has 85,292.
 
-The first Windows beta shipped with the earlier effects. [Windows beta 2](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.2) brings the new gun smoke and launch lighting into the downloadable game.
+The first Windows beta shipped with the earlier effects. Windows beta 2 brought the new gun smoke and launch lighting into the downloadable game.
 
 | [![The earlier model on the Samizdat page.](images/09-01-viewer-old.jpg)](images/09-01-viewer-old.jpg) | [![The new model on the same page. The initial view now shows the nose art.](images/09-02-viewer-new.jpg)](images/09-02-viewer-new.jpg) |
 |---|---|
 | The earlier model on the Samizdat page. | The new model on the same page. The initial view now shows the nose art. |
+
+## 10. What the observer couldn't see
+
+*1 January 2027*
+
+The camera in the film could go anywhere. In a mission, putting it beside the truck would give away the answer to the damage report. So the game waits until you send your report. Then it plays back a hit from your mission, before you see the grade.
+
+The top pair comes from Moving Convoy. Drivers with a clear road speed up. At a wreck they pass one at a time or queue behind it. The bottom pair comes from an A-10 run. We played both missions with automatic replay on and off and compared the scores. They matched.
+
+| [![The camera keeps pace with a truck as smoke crosses the road.](images/10-01-convoy.jpg)](images/10-01-convoy.jpg) | [![Fire catches in the truck bed behind the cab.](images/10-02-indirect.jpg)](images/10-02-indirect.jpg) |
+|---|---|
+| The camera keeps pace with a truck as smoke crosses the road. | Fire catches in the truck bed behind the cab. |
+
+| [![The replay follows the A-10 into the valley.](images/10-03-air.jpg)](images/10-03-air.jpg) | [![A second carrier is still visible beyond the burning wreck.](images/10-04-strike.jpg)](images/10-04-strike.jpg) |
+|---|---|
+| The replay follows the A-10 into the valley. | A second carrier is still visible beyond the burning wreck. |

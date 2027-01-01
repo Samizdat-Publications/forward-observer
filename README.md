@@ -2,7 +2,7 @@
 
 ![Status: in development](https://img.shields.io/badge/status-in%20development-d29922)
 
-**[Download for Windows x64](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.3/ForwardObserver-Windows-x64.exe)** &nbsp; / &nbsp; [Release notes and checksum](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.3) &nbsp; / &nbsp; [First mission](#your-first-mission) &nbsp; / &nbsp; [Controls](#controls)
+**[Download for Windows x64](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/ForwardObserver-Windows-x64.exe)** &nbsp; / &nbsp; [Release notes and checksum](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.4) &nbsp; / &nbsp; [First mission](#your-first-mission) &nbsp; / &nbsp; [Controls](#controls)
 
 You have a map, a radio and a pair of binoculars. Somewhere in the valley, a convoy has left the road. Find it, follow it through the trees and decide what to report when the dust clears.
 
@@ -14,17 +14,19 @@ You have a map, a radio and a pair of binoculars. Somewhere in the valley, a con
 
 The film above uses staged camera angles. [See four frames from actual mission replays](making-of/#10-what-the-observer-couldnt-see).
 
-**New in Windows beta 3** / In Moving Convoy and A-10 support, send your damage report to lock it in. If you hit a vehicle, you can see the strike up close before your grade appears. Press any key to skip. Watch again from the debrief with **INDIRECT FIRE CAM** or **AIR STRIKE CAM**. You can turn automatic playback off in Settings.
+**New in Windows beta 4** / New scores show the difficulty you played. Choose **USE BEST SEED** on the mission list to copy the number from your best run. Match the difficulty to try the same setup, or change it to see how you do. The game keeps a previous copy of your scores and settings and warns you if it cannot save a score.
+
+**Strike replays** / In Moving Convoy and A-10 support, send your damage report to lock it in. If you hit a vehicle, you can see the strike up close before your grade appears. Press any key to skip. Watch again from the debrief with **INDIRECT FIRE CAM** or **AIR STRIKE CAM**. You can turn automatic playback off in Settings.
 
 **Forward Observer** is a single-player observation and radio simulation by Stewart Gregerson, a former U.S. Army 13F. You stay at the observation post. The crews are voices on the radio, and you judge the damage from what you can see through the smoke. Eleven scenarios range from a guided introduction to a crossing under smoke, a night watch and support from Apaches and A-10s.
 
 ## Download and run
 
-1. On a **64-bit Windows PC**, [download ForwardObserver-Windows-x64.exe](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.3/ForwardObserver-Windows-x64.exe) (1.25 GB). You can also open [Releases](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.3) and select the EXE under **Assets**. GitHub's automatic source archives contain this page and its media only.
+1. On a **64-bit Windows PC**, [download ForwardObserver-Windows-x64.exe](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/ForwardObserver-Windows-x64.exe) (1.25 GB). You can also open [Releases](https://github.com/Samizdat-Publications/forward-observer/releases/tag/v0.9.1-beta.4) and select the EXE under **Assets**. GitHub's automatic source archives contain this page and its media only.
 2. Wait for the download to finish. Save the EXE somewhere you can find it and double-click it. The game data is built in. You need no installer, separate data file, Godot editor or account.
 3. Use a mouse and keyboard. A Vulkan-capable graphics card with current drivers is recommended. The game starts on **High**. If the view stutters, open **Settings** and try **Balanced** for Medium graphics at 90% 3D resolution.
 
-This is the **0.9.1-beta.3** Windows build. It is unsigned, so Windows may show an unknown-publisher warning. Check that the download came from **Samizdat-Publications/forward-observer**. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.3/SHA256SUMS.txt) if you want to verify the file. If the values differ, discard the file. Leave your security protections on.
+This is the **0.9.1-beta.4** Windows build. It is unsigned, so Windows may show an unknown-publisher warning. Check that the download came from **Samizdat-Publications/forward-observer**. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/Samizdat-Publications/forward-observer/releases/download/v0.9.1-beta.4/SHA256SUMS.txt) if you want to verify the file. If the values differ, discard the file. Leave your security protections on.
 
 ## Your first mission
 
@@ -83,7 +85,7 @@ A stationary vehicle may still be intact. The Field Guide lets you compare the s
 
 ## Help and feedback
 
-- **The download looks too small.** Check the filename. The playable release is one EXE of 1,253,233,872 bytes. A ZIP from the green Code button contains the public documentation and media.
+- **The download looks too small.** Check the filename. The playable release is one EXE of 1,253,238,536 bytes. A ZIP from the green Code button contains the public documentation and media.
 - **The game doesn't open.** Check your Windows architecture, the file hash and the graphics driver. There is no browser, Mac or Linux build in this release.
 - **The radio is waiting.** Look for a pending acknowledgement or select a response before pressing Enter. If you are looking at the valley, reopen the radio with R.
 - **Where are my results?** Settings and best results are saved locally. F12 captures go in the `screenshots` folder under `%APPDATA%\Godot\app_userdata\Forward Observer`.
